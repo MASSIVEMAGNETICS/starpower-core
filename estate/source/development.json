@@ -1,6 +1,6 @@
 {
   "draft_pull_request_count": 48,
-  "generated_at": "2026-11-29T20:55:56.094195+00:00",
+  "generated_at": "2026-11-30T09:03:49.477271+00:00",
   "open_pull_request_count": 78,
   "pull_requests": [
     {
@@ -11899,8 +11899,8 @@
       "evidence_status": "complete",
       "head_ref": "empire-maintenance/2026-09-08-assembler-sunokiller-canonical",
       "head_sha": "780c30dba29d8b0824d61dc57a4d585ca5284c15",
-      "mergeable": true,
-      "mergeable_state": "clean",
+      "mergeable": null,
+      "mergeable_state": "unknown",
       "number": 3,
       "origin_type": "HUMAN_OR_ACCOUNT_OWNER",
       "repository": "MASSIVEMAGNETICS/victor-sovereign-puzzle-assembler",
@@ -12104,8 +12104,8 @@
       "evidence_status": "complete",
       "head_ref": "empire-maintenance/2026-11-16-assembler-private-coverage",
       "head_sha": "a22fd8c6ea21252e275b0bc9f050dd340d594fe0",
-      "mergeable": true,
-      "mergeable_state": "clean",
+      "mergeable": null,
+      "mergeable_state": "unknown",
       "number": 5,
       "origin_type": "HUMAN_OR_ACCOUNT_OWNER",
       "repository": "MASSIVEMAGNETICS/victor-sovereign-puzzle-assembler",
@@ -12349,8 +12349,8 @@
       "evidence_status": "complete",
       "head_ref": "empire-maintenance/2026-11-16-puzzle-assembler-rem-counter",
       "head_sha": "66006fae4f45483dc7f9ea940e90f2a8a07191be",
-      "mergeable": true,
-      "mergeable_state": "clean",
+      "mergeable": null,
+      "mergeable_state": "unknown",
       "number": 6,
       "origin_type": "HUMAN_OR_ACCOUNT_OWNER",
       "repository": "MASSIVEMAGNETICS/victor-sovereign-puzzle-assembler",
@@ -16910,7 +16910,7 @@
       "updated_at": "2026-01-04T21:21:51Z"
     }
   ],
-  "receipt_sha256": "fd504fc664145e52eb74c47ee47ab623f17033a03b6bbe3c216c81bc807b199c",
+  "receipt_sha256": "36a08f2d7f51958a4604d2381b9dcd3d8fca6430bb1116274646e29995177642",
   "schema_version": "development-snapshot/v1",
   "source_ref": "0081416af8993279153fe73b10f88ebe5a061ac6",
   "unknown_pull_request_count": 0
