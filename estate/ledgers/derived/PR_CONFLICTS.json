@@ -1,5 +1,5 @@
 {
-  "conflict_count": 113,
+  "conflict_count": 134,
   "conflicts": [
     {
       "action": "BLOCK_PENDING_REVIEW",
@@ -1625,185 +1625,6 @@
       ],
       "left_pr": 2,
       "protected_concepts": [
-        "checkout",
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 7,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "action",
-        "actions",
-        "blockquote",
-        "bump",
-        "bumps",
-        "changed",
-        "changelog",
-        "checkout",
-        "code",
-        "compare",
-        "dependency",
-        "details",
-        "full",
-        "github",
-        "href",
-        "https",
-        "manager",
-        "node",
-        "notes",
-        "package",
-        "redirect",
-        "release",
-        "releases",
-        "sourced",
-        "strong",
-        "summary",
-        "what",
-        "when",
-        "workflow"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 2,
-      "protected_concepts": [
-        "checkout",
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 12,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "actions",
-        "blockquote",
-        "breaking",
-        "bump",
-        "changed",
-        "checkout",
-        "code",
-        "contributors",
-        "dependabot",
-        "details",
-        "documentation",
-        "github",
-        "href",
-        "https",
-        "improve",
-        "notes",
-        "package",
-        "redirect",
-        "release",
-        "releases",
-        "sourced",
-        "summary",
-        "version",
-        "when",
-        "workflow"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 2,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 16,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "blockquote",
-        "changed",
-        "changelog",
-        "code",
-        "compare",
-        "details",
-        "full",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "sourced",
-        "strong",
-        "summary",
-        "valid",
-        "version",
-        "what"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 2,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 17,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "blockquote",
-        "bump",
-        "bumps",
-        "code",
-        "details",
-        "documentation",
-        "github",
-        "href",
-        "https",
-        "node",
-        "notes",
-        "performance",
-        "redirect",
-        "release",
-        "releases",
-        "setup",
-        "sourced",
-        "summary",
-        "when"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 2,
-      "protected_concepts": [
         "checkout"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
@@ -1827,6 +1648,252 @@
         "releases",
         "workflow",
         "workflows"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 2,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 22,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changed",
+        "changelog",
+        "code",
+        "compare",
+        "details",
+        "full",
+        "github",
+        "href",
+        "https",
+        "lang",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "strong",
+        "summary",
+        "upgrade",
+        "version",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 2,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 23,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "cache",
+        "changelog",
+        "code",
+        "details",
+        "error",
+        "false",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "uses",
+        "version",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 2,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 24,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "node",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 2,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "actions",
+        "blockquote",
+        "code",
+        "compare",
+        "dependabot",
+        "dependency",
+        "details",
+        "form",
+        "github",
+        "href",
+        "https",
+        "more",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "upgrade",
+        "version",
+        "your"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 2,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 26,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "changed",
+        "code",
+        "dependency",
+        "details",
+        "github",
+        "href",
+        "https",
+        "json",
+        "make",
+        "notes",
+        "package",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "what",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 2,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "details",
+        "documentation",
+        "ensure",
+        "false",
+        "github",
+        "href",
+        "https",
+        "json",
+        "more",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "strong",
+        "summary",
+        "valid",
+        "version",
+        "when"
       ]
     },
     {
@@ -2004,168 +2071,6 @@
       ]
     },
     {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 3,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 7,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "action",
-        "actions",
-        "blockquote",
-        "bump",
-        "bumps",
-        "changelog",
-        "code",
-        "compare",
-        "details",
-        "full",
-        "github",
-        "href",
-        "https",
-        "node",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "remove",
-        "sourced",
-        "strong",
-        "summary",
-        "support"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": true,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 3,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 12,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "actions",
-        "blockquote",
-        "bump",
-        "code",
-        "details",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "remove",
-        "sourced",
-        "summary",
-        "support"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": true,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 3,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 16,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "blockquote",
-        "changelog",
-        "code",
-        "compare",
-        "config",
-        "default",
-        "details",
-        "full",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "sourced",
-        "strong",
-        "summary",
-        "support"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 3,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 17,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "blockquote",
-        "bump",
-        "bumps",
-        "code",
-        "details",
-        "github",
-        "href",
-        "https",
-        "node",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "remove",
-        "runtime",
-        "setup",
-        "sourced",
-        "state",
-        "summary",
-        "support"
-      ]
-    },
-    {
       "action": "REVIEW",
       "base_ref": "main",
       "both_mergeable_false": false,
@@ -2189,6 +2094,230 @@
         "install",
         "keep",
         "releases",
+        "test"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 3,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 22,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "compare",
+        "default",
+        "details",
+        "full",
+        "github",
+        "href",
+        "https",
+        "install",
+        "keep",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "remove",
+        "sourced",
+        "strong",
+        "summary",
+        "support"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 3,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 23,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 3,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 24,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "node",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 3,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "actions",
+        "blockquote",
+        "code",
+        "compare",
+        "details",
+        "form",
+        "github",
+        "href",
+        "https",
+        "install",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 3,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 26,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "keep",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "test"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 3,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "default",
+        "deprecated",
+        "details",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "strong",
+        "summary",
         "test"
       ]
     },
@@ -2301,167 +2430,6 @@
       ]
     },
     {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 4,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 7,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "action",
-        "actions",
-        "blockquote",
-        "bump",
-        "bumps",
-        "changelog",
-        "code",
-        "compare",
-        "details",
-        "full",
-        "github",
-        "href",
-        "https",
-        "node",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "remove",
-        "sourced",
-        "strong",
-        "summary",
-        "support"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": true,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 4,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 12,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "actions",
-        "blockquote",
-        "bump",
-        "code",
-        "details",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "remove",
-        "sourced",
-        "summary",
-        "support"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": true,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 4,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 16,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "blockquote",
-        "changelog",
-        "code",
-        "compare",
-        "config",
-        "default",
-        "details",
-        "full",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "server",
-        "sourced",
-        "strong",
-        "summary",
-        "support"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 4,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 17,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "blockquote",
-        "bump",
-        "bumps",
-        "code",
-        "details",
-        "github",
-        "href",
-        "https",
-        "node",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "remove",
-        "runtime",
-        "sourced",
-        "summary",
-        "support"
-      ]
-    },
-    {
       "action": "REVIEW",
       "base_ref": "main",
       "both_mergeable_false": false,
@@ -2486,6 +2454,226 @@
         "releases",
         "test",
         "token"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 4,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 22,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "compare",
+        "default",
+        "details",
+        "full",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "remove",
+        "sourced",
+        "strong",
+        "summary",
+        "support"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 4,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 23,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 4,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 24,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "node",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 4,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "actions",
+        "blockquote",
+        "code",
+        "compare",
+        "details",
+        "form",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 4,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 26,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "test"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 4,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "default",
+        "deprecated",
+        "details",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "strong",
+        "summary",
+        "test"
       ]
     },
     {
@@ -2536,162 +2724,6 @@
       ]
     },
     {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 5,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 7,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "action",
-        "actions",
-        "blockquote",
-        "bump",
-        "bumps",
-        "changelog",
-        "code",
-        "compare",
-        "details",
-        "full",
-        "github",
-        "href",
-        "https",
-        "node",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "sourced",
-        "strong",
-        "summary"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": true,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 5,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 12,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "actions",
-        "blockquote",
-        "bump",
-        "code",
-        "details",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "sourced",
-        "summary",
-        "version"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": true,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 5,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 16,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "blockquote",
-        "changelog",
-        "code",
-        "compare",
-        "config",
-        "default",
-        "details",
-        "full",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "sourced",
-        "strong",
-        "summary",
-        "version"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 5,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 17,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "blockquote",
-        "bump",
-        "bumps",
-        "code",
-        "details",
-        "github",
-        "href",
-        "https",
-        "node",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "runtime",
-        "setup",
-        "sourced",
-        "summary"
-      ]
-    },
-    {
       "action": "REVIEW",
       "base_ref": "main",
       "both_mergeable_false": false,
@@ -2724,35 +2756,27 @@
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
-      "left_pr": 6,
+      "left_pr": 5,
       "protected_concepts": [
-        "checkout",
         "release"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 7,
+      "right_pr": 22,
       "risk_score": 95,
       "shared_basenames": [],
       "shared_components": [],
       "shared_paths": [],
       "shared_semantic_tokens": [
-        "action",
-        "actions",
         "blockquote",
-        "bump",
-        "bumps",
-        "changed",
         "changelog",
-        "checkout",
         "code",
         "compare",
+        "default",
         "details",
         "full",
         "github",
         "href",
         "https",
-        "instead",
-        "node",
         "notes",
         "redirect",
         "release",
@@ -2760,51 +2784,6 @@
         "sourced",
         "strong",
         "summary",
-        "support",
-        "what"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 6,
-      "protected_concepts": [
-        "checkout",
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 12,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "actions",
-        "blockquote",
-        "bump",
-        "changed",
-        "checkout",
-        "code",
-        "details",
-        "directly",
-        "file",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "requirements",
-        "sourced",
-        "summary",
-        "support",
-        "updated",
         "version"
       ]
     },
@@ -2816,27 +2795,21 @@
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
-      "left_pr": 6,
+      "left_pr": 5,
       "protected_concepts": [
         "release"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 16,
+      "right_pr": 23,
       "risk_score": 95,
       "shared_basenames": [],
       "shared_components": [],
       "shared_paths": [],
       "shared_semantic_tokens": [
         "blockquote",
-        "changed",
         "changelog",
         "code",
-        "compare",
-        "config",
         "details",
-        "docs",
-        "file",
-        "full",
         "github",
         "href",
         "https",
@@ -2844,13 +2817,9 @@
         "redirect",
         "release",
         "releases",
-        "requirements",
         "sourced",
-        "strong",
         "summary",
-        "support",
-        "version",
-        "what"
+        "version"
       ]
     },
     {
@@ -2861,12 +2830,12 @@
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
-      "left_pr": 6,
+      "left_pr": 5,
       "protected_concepts": [
         "release"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 17,
+      "right_pr": 24,
       "risk_score": 95,
       "shared_basenames": [],
       "shared_components": [],
@@ -2886,9 +2855,118 @@
         "release",
         "releases",
         "sourced",
+        "summary"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 5,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "actions",
+        "blockquote",
+        "code",
+        "compare",
+        "details",
+        "form",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
         "summary",
-        "support",
-        "updated"
+        "version"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 5,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 26,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "test"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 5,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "default",
+        "details",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "strong",
+        "summary",
+        "test",
+        "version"
       ]
     },
     {
@@ -2938,57 +3016,12 @@
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
-      "left_pr": 7,
-      "protected_concepts": [
-        "checkout",
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 12,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "actions",
-        "blockquote",
-        "bump",
-        "cases",
-        "changed",
-        "checkout",
-        "code",
-        "details",
-        "github",
-        "href",
-        "https",
-        "notes",
-        "package",
-        "redirect",
-        "release",
-        "releases",
-        "remove",
-        "sourced",
-        "summary",
-        "support",
-        "tests",
-        "when",
-        "workflow"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 7,
+      "left_pr": 6,
       "protected_concepts": [
         "release"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 16,
+      "right_pr": 22,
       "risk_score": 95,
       "shared_basenames": [],
       "shared_components": [],
@@ -3000,8 +3033,682 @@
         "code",
         "compare",
         "details",
-        "flag",
         "full",
+        "github",
+        "href",
+        "https",
+        "multiple",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "requirements",
+        "separate",
+        "sourced",
+        "strong",
+        "summary",
+        "support",
+        "version"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 6,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 23,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "code",
+        "details",
+        "file",
+        "github",
+        "href",
+        "https",
+        "instead",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "requirements",
+        "sourced",
+        "summary",
+        "version"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 6,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 24,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "node",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "updated"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 6,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "actions",
+        "blockquote",
+        "code",
+        "compare",
+        "details",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "requirements",
+        "sourced",
+        "summary",
+        "version",
+        "your"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 6,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 26,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "bump",
+        "bumps",
+        "changed",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "make",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "store",
+        "summary",
+        "what"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 6,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changelog",
+        "cleanup",
+        "code",
+        "details",
+        "docs",
+        "github",
+        "href",
+        "https",
+        "minimum",
+        "notes",
+        "redirect",
+        "release",
+        "releases",
+        "requirements",
+        "sourced",
+        "strong",
+        "summary",
+        "version"
+      ]
+    },
+    {
+      "action": "REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 21,
+      "protected_concepts": [],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 22,
+      "risk_score": 60,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "added",
+        "before",
+        "case",
+        "changed",
+        "close",
+        "full",
+        "gateway",
+        "github",
+        "https",
+        "install",
+        "keep",
+        "loopback",
+        "releases",
+        "remains",
+        "separate"
+      ]
+    },
+    {
+      "action": "REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 21,
+      "protected_concepts": [],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 23,
+      "risk_score": 60,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "command",
+        "environment",
+        "existing",
+        "false",
+        "file",
+        "files",
+        "gateway",
+        "github",
+        "https",
+        "longer",
+        "python",
+        "read",
+        "releases",
+        "windows"
+      ]
+    },
+    {
+      "action": "REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 21,
+      "protected_concepts": [],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 24,
+      "risk_score": 60,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "added",
+        "also",
+        "available",
+        "before",
+        "desktop",
+        "electron",
+        "github",
+        "https",
+        "order",
+        "other",
+        "releases",
+        "that",
+        "updated",
+        "where"
+      ]
+    },
+    {
+      "action": "REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 21,
+      "protected_concepts": [],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 60,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "actions",
+        "also",
+        "close",
+        "commit",
+        "commits",
+        "development",
+        "gateway",
+        "github",
+        "have",
+        "https",
+        "install",
+        "releases",
+        "that",
+        "will"
+      ]
+    },
+    {
+      "action": "REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 21,
+      "protected_concepts": [],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 26,
+      "risk_score": 60,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "assertions",
+        "changed",
+        "desktop",
+        "electron",
+        "github",
+        "head",
+        "https",
+        "json",
+        "keep",
+        "order",
+        "package",
+        "path",
+        "read",
+        "releases",
+        "test"
+      ]
+    },
+    {
+      "action": "REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 21,
+      "protected_concepts": [],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
+      "risk_score": 60,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "added",
+        "also",
+        "aware",
+        "case",
+        "commit",
+        "commits",
+        "context",
+        "documentation",
+        "existing",
+        "false",
+        "gateway",
+        "github",
+        "have",
+        "https",
+        "implement",
+        "json",
+        "only",
+        "python",
+        "rather",
+        "releases",
+        "review",
+        "test",
+        "than",
+        "that",
+        "where",
+        "will"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 22,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 23,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blob",
+        "blockquote",
+        "changelog",
+        "code",
+        "details",
+        "fixed",
+        "gateway",
+        "github",
+        "href",
+        "https",
+        "latest",
+        "notes",
+        "permit",
+        "redirect",
+        "release",
+        "releases",
+        "requirement",
+        "requirements",
+        "sourced",
+        "summary",
+        "them",
+        "updates",
+        "value",
+        "version",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 22,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 24,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "added",
+        "after",
+        "alive",
+        "before",
+        "blockquote",
+        "code",
+        "details",
+        "extension",
+        "fixed",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "quot",
+        "redirect",
+        "release",
+        "releases",
+        "response",
+        "sourced",
+        "summary",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 22,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "body",
+        "close",
+        "code",
+        "compare",
+        "details",
+        "gateway",
+        "github",
+        "header",
+        "href",
+        "https",
+        "install",
+        "latest",
+        "notes",
+        "permit",
+        "redirect",
+        "release",
+        "releases",
+        "requirement",
+        "requirements",
+        "sourced",
+        "summary",
+        "updates",
+        "upgrade",
+        "version"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 22,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 26,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "changed",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "keep",
+        "notes",
+        "quot",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 22,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "added",
+        "august",
+        "based",
+        "blob",
+        "blockquote",
+        "case",
+        "changelog",
+        "code",
+        "default",
+        "details",
+        "fixed",
+        "gateway",
+        "github",
+        "href",
+        "https",
+        "latest",
+        "notes",
+        "permit",
+        "redirect",
+        "release",
+        "releases",
+        "requirement",
+        "requirements",
+        "sourced",
+        "strong",
+        "summary",
+        "supported",
+        "updates",
+        "version",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 23,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 24,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "code",
+        "contents",
+        "details",
+        "fixed",
         "github",
         "href",
         "https",
@@ -3010,10 +3717,177 @@
         "release",
         "releases",
         "sourced",
-        "strong",
         "summary",
-        "support",
-        "what"
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 23,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "code",
+        "details",
+        "gateway",
+        "github",
+        "href",
+        "https",
+        "issues",
+        "latest",
+        "notes",
+        "permit",
+        "redirect",
+        "release",
+        "releases",
+        "requirement",
+        "requirements",
+        "sourced",
+        "summary",
+        "updates",
+        "version"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 23,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 26,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "code",
+        "details",
+        "github",
+        "href",
+        "https",
+        "issues",
+        "notes",
+        "read",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 23,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [
+        "gateway"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blob",
+        "blockquote",
+        "changelog",
+        "code",
+        "details",
+        "existing",
+        "false",
+        "fixed",
+        "following",
+        "gateway",
+        "github",
+        "href",
+        "https",
+        "issues",
+        "latest",
+        "notes",
+        "permit",
+        "python",
+        "redirect",
+        "release",
+        "releases",
+        "requirement",
+        "requirements",
+        "same",
+        "sourced",
+        "string",
+        "summary",
+        "updates",
+        "version",
+        "when"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 24,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 25,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "also",
+        "blockquote",
+        "code",
+        "details",
+        "features",
+        "github",
+        "href",
+        "https",
+        "notes",
+        "query",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary",
+        "that"
       ]
     },
     {
@@ -3026,12 +3900,12 @@
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
-      "left_pr": 7,
+      "left_pr": 24,
       "protected_concepts": [
         "release"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 17,
+      "right_pr": 26,
       "risk_score": 95,
       "shared_basenames": [
         "package.json"
@@ -3050,22 +3924,17 @@
         "desktop",
         "details",
         "electron",
-        "flag",
         "github",
         "href",
         "https",
-        "linux",
-        "node",
         "notes",
-        "platform",
+        "order",
+        "quot",
         "redirect",
         "release",
         "releases",
-        "remove",
         "sourced",
         "summary",
-        "support",
-        "tree",
         "when"
       ]
     },
@@ -3077,50 +3946,91 @@
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
-      "left_pr": 7,
+      "left_pr": 24,
       "protected_concepts": [
-        "checkout"
+        "release"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 21,
+      "right_pr": 27,
       "risk_score": 95,
       "shared_basenames": [],
       "shared_components": [],
       "shared_paths": [],
       "shared_semantic_tokens": [
-        "actions",
-        "changed",
-        "checkout",
-        "deploy",
-        "desktop",
-        "electron",
-        "full",
+        "added",
+        "also",
+        "blockquote",
+        "code",
+        "details",
+        "fixed",
         "github",
-        "head",
+        "href",
+        "html",
         "https",
-        "only",
-        "package",
-        "path",
+        "notes",
+        "omitted",
+        "redirect",
+        "release",
         "releases",
-        "settings",
-        "tests",
-        "workflow"
+        "sourced",
+        "summary",
+        "that",
+        "when",
+        "where"
       ]
     },
     {
       "action": "BLOCK_PENDING_REVIEW",
       "base_ref": "main",
-      "both_mergeable_false": true,
+      "both_mergeable_false": false,
       "kinds": [
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
-      "left_pr": 12,
+      "left_pr": 25,
       "protected_concepts": [
         "release"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 16,
+      "right_pr": 26,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "blockquote",
+        "code",
+        "dependency",
+        "details",
+        "extraction",
+        "github",
+        "href",
+        "https",
+        "issues",
+        "name",
+        "notes",
+        "project",
+        "redirect",
+        "release",
+        "releases",
+        "sourced",
+        "summary"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 25,
+      "protected_concepts": [
+        "release"
+      ],
+      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
+      "right_pr": 27,
       "risk_score": 95,
       "shared_basenames": [],
       "shared_components": [
@@ -3128,20 +4038,22 @@
       ],
       "shared_paths": [],
       "shared_semantic_tokens": [
-        "added",
+        "also",
+        "been",
         "blockquote",
-        "case",
-        "changed",
         "code",
         "commit",
+        "commits",
         "details",
-        "file",
-        "fixed",
         "gateway",
         "github",
+        "have",
         "href",
         "https",
+        "includes",
+        "issues",
         "latest",
+        "more",
         "notes",
         "permit",
         "redirect",
@@ -3149,105 +4061,12 @@
         "releases",
         "requirement",
         "requirements",
-        "reset",
         "sourced",
         "summary",
-        "support",
-        "updates",
-        "version"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 12,
-      "protected_concepts": [
-        "release"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 17,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "added",
-        "blockquote",
-        "bump",
-        "code",
-        "details",
-        "documentation",
-        "fixed",
-        "free",
-        "github",
-        "href",
-        "https",
-        "improved",
-        "missing",
-        "notes",
-        "redirect",
-        "release",
-        "releases",
-        "remove",
-        "sourced",
-        "summary",
-        "support",
-        "updated",
-        "when"
-      ]
-    },
-    {
-      "action": "BLOCK_PENDING_REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE",
-        "CANONICALITY_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 12,
-      "protected_concepts": [
-        "checkout"
-      ],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 21,
-      "risk_score": 95,
-      "shared_basenames": [],
-      "shared_components": [
-        "gateway"
-      ],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "actions",
-        "added",
-        "behavior",
-        "case",
-        "changed",
-        "checkout",
-        "command",
-        "commit",
-        "directly",
-        "documentation",
-        "file",
-        "follow",
-        "gateway",
-        "github",
-        "https",
-        "longer",
-        "package",
-        "python",
-        "releases",
-        "root",
-        "skip",
-        "tests",
         "that",
-        "updated",
-        "windows",
-        "workflow"
+        "updates",
+        "version",
+        "will"
       ]
     },
     {
@@ -3258,107 +4077,35 @@
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
-      "left_pr": 16,
+      "left_pr": 26,
       "protected_concepts": [
         "release"
       ],
       "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 17,
+      "right_pr": 27,
       "risk_score": 95,
       "shared_basenames": [],
       "shared_components": [],
       "shared_paths": [],
       "shared_semantic_tokens": [
-        "added",
         "blockquote",
         "code",
         "details",
-        "fixed",
-        "flag",
+        "encode",
+        "escape",
         "github",
-        "headers",
         "href",
-        "html",
         "https",
+        "issues",
+        "json",
         "notes",
-        "omitted",
-        "process",
         "redirect",
         "release",
         "releases",
         "sourced",
         "summary",
-        "support"
-      ]
-    },
-    {
-      "action": "REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 16,
-      "protected_concepts": [],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 21,
-      "risk_score": 60,
-      "shared_basenames": [],
-      "shared_components": [
-        "gateway"
-      ],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "added",
-        "case",
-        "changed",
-        "commit",
-        "commits",
-        "context",
-        "file",
-        "full",
-        "gateway",
-        "github",
-        "https",
-        "level",
-        "releases",
-        "revert"
-      ]
-    },
-    {
-      "action": "REVIEW",
-      "base_ref": "main",
-      "both_mergeable_false": false,
-      "kinds": [
-        "SEMANTIC_COLLISION_CANDIDATE"
-      ],
-      "left_pr": 17,
-      "protected_concepts": [],
-      "repository": "MASSIVEMAGNETICS/VICTOR-SSI",
-      "right_pr": 21,
-      "risk_score": 60,
-      "shared_basenames": [],
-      "shared_components": [],
-      "shared_paths": [],
-      "shared_semantic_tokens": [
-        "added",
-        "also",
-        "close",
-        "desktop",
-        "documentation",
-        "electron",
-        "github",
-        "https",
-        "image",
-        "network",
-        "other",
-        "passed",
-        "releases",
-        "static",
-        "updated",
-        "validation",
-        "were",
-        "where"
+        "test",
+        "when"
       ]
     },
     {
@@ -5569,6 +6316,6 @@
     }
   ],
   "schema_version": "conflict-snapshot/v1",
-  "snapshot_sha256": "ebfa87bf7e77913cc8fa5694a969dc93635358de4ff745dd8baa258c862f39b3",
-  "source_development_receipt_sha256": "36a08f2d7f51958a4604d2381b9dcd3d8fca6430bb1116274646e29995177642"
+  "snapshot_sha256": "27f6ce75c4b02f4f3bc61e87bde32be0832446511abd1cf00453276f57265f79",
+  "source_development_receipt_sha256": "edc5ceed9c882fba8de88c7b20cf721d1971e327c41744f23cb02548ecc79d6d"
 }
