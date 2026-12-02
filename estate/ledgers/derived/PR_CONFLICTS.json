@@ -1,5 +1,5 @@
 {
-  "conflict_count": 134,
+  "conflict_count": 141,
   "conflicts": [
     {
       "action": "BLOCK_PENDING_REVIEW",
@@ -241,6 +241,39 @@
         "validation",
         "verify",
         "without"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 30,
+      "protected_concepts": [
+        "deployment"
+      ],
+      "repository": "MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io",
+      "right_pr": 60,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "already",
+        "before",
+        "deployment",
+        "existing",
+        "https",
+        "login",
+        "origin",
+        "page",
+        "remains",
+        "static",
+        "that",
+        "validation"
       ]
     },
     {
@@ -585,6 +618,59 @@
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
       ],
+      "left_pr": 45,
+      "protected_concepts": [
+        "deployment"
+      ],
+      "repository": "MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io",
+      "right_pr": 60,
+      "risk_score": 95,
+      "shared_basenames": [
+        "index.html"
+      ],
+      "shared_components": [
+        "tests"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "candidate",
+        "contract",
+        "could",
+        "current",
+        "demo",
+        "deployment",
+        "discovery",
+        "evidence",
+        "heard",
+        "only",
+        "page",
+        "payment",
+        "regression",
+        "remove",
+        "repository",
+        "rollback",
+        "route",
+        "scope",
+        "silently",
+        "site",
+        "store",
+        "test",
+        "tests",
+        "that",
+        "verification",
+        "when",
+        "while"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "STRUCTURAL_BASENAME_COLLISION",
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
       "left_pr": 54,
       "protected_concepts": [
         "checkout"
@@ -711,6 +797,37 @@
         "metadata",
         "registry",
         "source",
+        "verification"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "STRUCTURAL_BASENAME_COLLISION",
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 54,
+      "protected_concepts": [
+        "deployment"
+      ],
+      "repository": "MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io",
+      "right_pr": 60,
+      "risk_score": 95,
+      "shared_basenames": [
+        "index.html"
+      ],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "customer",
+        "deployment",
+        "existing",
+        "legacy",
+        "page",
+        "stripe",
         "verification"
       ]
     },
@@ -872,6 +989,48 @@
         "verification",
         "verify",
         "webhook"
+      ]
+    },
+    {
+      "action": "REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "STRUCTURAL_BASENAME_COLLISION",
+        "SEMANTIC_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 56,
+      "protected_concepts": [],
+      "repository": "MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io",
+      "right_pr": 60,
+      "risk_score": 70,
+      "shared_basenames": [
+        "index.html"
+      ],
+      "shared_components": [
+        "tests"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "before",
+        "bheard",
+        "billing",
+        "current",
+        "file",
+        "heard",
+        "independent",
+        "only",
+        "origin",
+        "payment",
+        "python",
+        "regression",
+        "safety",
+        "scope",
+        "secrets",
+        "stripe",
+        "tests",
+        "unittest",
+        "verification"
       ]
     },
     {
@@ -1051,6 +1210,65 @@
       "base_ref": "main",
       "both_mergeable_false": false,
       "kinds": [
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 57,
+      "protected_concepts": [
+        "deployment",
+        "security"
+      ],
+      "repository": "MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io",
+      "right_pr": 60,
+      "risk_score": 95,
+      "shared_basenames": [],
+      "shared_components": [],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "before",
+        "bheard",
+        "billing",
+        "bounded",
+        "candidate",
+        "closing",
+        "contract",
+        "customer",
+        "deployment",
+        "does",
+        "duplicate",
+        "evidence",
+        "existing",
+        "failure",
+        "heard",
+        "https",
+        "independent",
+        "keep",
+        "link",
+        "manual",
+        "missing",
+        "mode",
+        "only",
+        "origin",
+        "payment",
+        "prevent",
+        "remains",
+        "rollback",
+        "safety",
+        "same",
+        "scope",
+        "secrets",
+        "security",
+        "site",
+        "stripe",
+        "test",
+        "tests"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
         "FILE_OVERLAP",
         "STRUCTURAL_BASENAME_COLLISION",
         "SEMANTIC_COLLISION_CANDIDATE",
@@ -1149,6 +1367,147 @@
         "verification",
         "webhook",
         "were"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "STRUCTURAL_BASENAME_COLLISION",
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 58,
+      "protected_concepts": [
+        "deployment"
+      ],
+      "repository": "MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io",
+      "right_pr": 60,
+      "risk_score": 95,
+      "shared_basenames": [
+        "index.html"
+      ],
+      "shared_components": [
+        "tests"
+      ],
+      "shared_paths": [],
+      "shared_semantic_tokens": [
+        "assets",
+        "bheard",
+        "bheardnetwork",
+        "billing",
+        "branch",
+        "candidate",
+        "communication",
+        "configuration",
+        "contains",
+        "contract",
+        "current",
+        "customer",
+        "deployment",
+        "does",
+        "existing",
+        "heard",
+        "https",
+        "independent",
+        "keep",
+        "known",
+        "link",
+        "logo",
+        "only",
+        "origin",
+        "page",
+        "payment",
+        "remains",
+        "remote",
+        "repository",
+        "rollback",
+        "root",
+        "safety",
+        "same",
+        "scope",
+        "secrets",
+        "separate",
+        "site",
+        "static",
+        "store",
+        "stripe",
+        "test",
+        "tests",
+        "that",
+        "unittest",
+        "verification",
+        "while",
+        "work"
+      ]
+    },
+    {
+      "action": "BLOCK_PENDING_REVIEW",
+      "base_ref": "main",
+      "both_mergeable_false": false,
+      "kinds": [
+        "FILE_OVERLAP",
+        "STRUCTURAL_BASENAME_COLLISION",
+        "SEMANTIC_COLLISION_CANDIDATE",
+        "CANONICALITY_COLLISION_CANDIDATE"
+      ],
+      "left_pr": 59,
+      "protected_concepts": [
+        "deployment"
+      ],
+      "repository": "MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io",
+      "right_pr": 60,
+      "risk_score": 95,
+      "shared_basenames": [
+        "BUILD_EVIDENCE.md",
+        "index.html"
+      ],
+      "shared_components": [
+        "bheardnetwork",
+        "tests"
+      ],
+      "shared_paths": [
+        "bheardnetwork/BUILD_EVIDENCE.md",
+        "bheardnetwork/index.html"
+      ],
+      "shared_semantic_tokens": [
+        "assets",
+        "before",
+        "bheard",
+        "bheardnetwork",
+        "billing",
+        "branch",
+        "contract",
+        "current",
+        "customer",
+        "demo",
+        "deployment",
+        "does",
+        "evidence",
+        "existing",
+        "four",
+        "heard",
+        "https",
+        "independent",
+        "logo",
+        "media",
+        "missing",
+        "only",
+        "payment",
+        "regression",
+        "remains",
+        "remove",
+        "repository",
+        "rollback",
+        "secrets",
+        "site",
+        "static",
+        "test",
+        "tests",
+        "unmerged",
+        "validation",
+        "verification"
       ]
     },
     {
@@ -6316,6 +6675,6 @@
     }
   ],
   "schema_version": "conflict-snapshot/v1",
-  "snapshot_sha256": "27f6ce75c4b02f4f3bc61e87bde32be0832446511abd1cf00453276f57265f79",
-  "source_development_receipt_sha256": "edc5ceed9c882fba8de88c7b20cf721d1971e327c41744f23cb02548ecc79d6d"
+  "snapshot_sha256": "f8a678febdc7adff625d03ecd7af193ffe0727a4d352cb4134aba317b6009f6e",
+  "source_development_receipt_sha256": "c1fc28bb673522f4d5cb768d2ad95958a5d7868d0fee78809cf2920f0126d911"
 }
