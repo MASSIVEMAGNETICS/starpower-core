@@ -4493,7 +4493,7 @@
     {
       "action": "BLOCK_PENDING_REVIEW",
       "base_ref": "main",
-      "both_mergeable_false": false,
+      "both_mergeable_false": true,
       "kinds": [
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
@@ -4531,7 +4531,7 @@
     {
       "action": "BLOCK_PENDING_REVIEW",
       "base_ref": "main",
-      "both_mergeable_false": false,
+      "both_mergeable_false": true,
       "kinds": [
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
@@ -4670,7 +4670,7 @@
     {
       "action": "BLOCK_PENDING_REVIEW",
       "base_ref": "main",
-      "both_mergeable_false": false,
+      "both_mergeable_false": true,
       "kinds": [
         "SEMANTIC_COLLISION_CANDIDATE",
         "CANONICALITY_COLLISION_CANDIDATE"
@@ -6675,6 +6675,6 @@
     }
   ],
   "schema_version": "conflict-snapshot/v1",
-  "snapshot_sha256": "2f6efb34af713679da7a83209cefc18b8be656bdf301b5faf8748bc3330e3543",
-  "source_development_receipt_sha256": "5a8e992574fd9605d5ad8e1d1eca19a503f9de61c79811eda836708af3b9e595"
+  "snapshot_sha256": "173dd5dcb8b557d6ac1520dc984ba807490d9b83160035320e138fdb2c9ea421",
+  "source_development_receipt_sha256": "9b730529bb785a0f766aade140a8ea596ed2857fcb4dad52565e832b3e172293"
 }
